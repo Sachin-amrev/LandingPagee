@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tata1Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .privacy-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 120px 20px 80px;
+            background: var(--bg-primary);
+            min-height: 100vh;
+        }
+        
+        .privacy-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .privacy-title {
+            font-size: 3rem;
+            font-weight: 700;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+        
+        .privacy-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+        
+        .effective-date {
+            background: var(--card-gradient);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+            padding: 1rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 25px var(--shadow-color);
+        }
+        
+        .privacy-content {
+            background: var(--card-gradient);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 8px 25px var(--shadow-color);
+            line-height: 1.8;
+        }
+        
+        .privacy-section {
+            margin-bottom: 2rem;
+        }
+        
+        .privacy-section h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        
+        .privacy-section h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin: 1.5rem 0 0.5rem 0;
+        }
+        
+        .privacy-section p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+        
+        .privacy-section ul {
+            color: var(--text-secondary);
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .privacy-section li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-info {
+            background: var(--accent-gradient);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+            text-align: center;
+        }
+        
+        .contact-info h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s ease;
+        }
+        
+        .contact-info a:hover {
+            opacity: 0.8;
+        }
+        
+        .back-button {
+            position: fixed;
+            top: 90px;
+            left: 20px;
+            background: var(--accent-gradient);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 0.75rem 1.5rem;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px var(--shadow-glow);
+            z-index: 1000;
+        }
+        
+        .back-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px var(--shadow-glow);
+        }
+        
+        .back-button i {
+            margin-right: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .privacy-container {
+                padding: 100px 15px 60px;
+            }
+            
+            .privacy-title {
+                font-size: 2rem;
+            }
+            
+            .privacy-content {
+                padding: 1.5rem;
+            }
+            
+            .back-button {
+                position: relative;
+                top: auto;
+                left: auto;
+                margin-bottom: 2rem;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Tata1Store</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#products" class="nav-link">Products</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Back Button -->
+    <button class="back-button" onclick="window.location.href='index.html'">
+        <i class="fas fa-arrow-left"></i>Back to Store
+    </button>
+
+    <!-- Privacy Policy Content -->
+    <div class="privacy-container">
+        <div class="privacy-header">
+            <h1 class="privacy-title">Privacy Policy</h1>
+            <p class="privacy-subtitle">Tata1Store - Your Privacy Matters</p>
+            <div class="effective-date">
+                <strong>Effective Date:</strong> December 2024
+            </div>
+        </div>
+
+        <div class="privacy-content">
+            <div class="privacy-section">
+                <p>At Tata1Store, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard the data you provide while using our website and services.</p>
+            </div>
+
+            <div class="privacy-section">
+                <h2>1. Information We Collect</h2>
+                <p>When you use Tata1Store (<a href="https://tata1store.shop" target="_blank" style="color: var(--accent-color);">https://tata1store.shop</a>), we may collect the following types of information:</p>
+                
+                <h3>Personal Information:</h3>
+                <p>Name, email address, phone number, billing and shipping address, and payment details.</p>
+                
+                <h3>Account Information:</h3>
+                <p>Login credentials, order history, and preferences.</p>
+                
+                <h3>Usage Information:</h3>
+                <p>Information about how you interact with our website, including pages visited, products viewed, and purchase behavior.</p>
+            </div>
+
+            <div class="privacy-section">
+                <h2>2. How We Use Your Information</h2>
+                <p>We use the collected information to:</p>
+                <ul>
+                    <li>Process your orders and deliver products.</li>
+                    <li>Communicate with you about your orders, offers, and updates.</li>
+                    <li>Improve our website, services, and user experience.</li>
+                    <li>Ensure the security of our website and prevent fraudulent activities.</li>
+                </ul>
+            </div>
+
+            <div class="privacy-section">
+                <h2>3. Sharing of Information</h2>
+                <p>We do not sell or rent your personal information to third parties. We may share information with:</p>
+                
+                <h3>Service Providers:</h3>
+                <p>Companies that help us operate the website, process payments, or deliver products.</p>
+                
+                <h3>Legal Authorities:</h3>
+                <p>If required by law or to protect our rights and safety.</p>
+            </div>
+
+            <div class="privacy-section">
+                <h2>4. Cookies and Tracking</h2>
+                <p>We use cookies and similar technologies to enhance your shopping experience, analyze website performance, and provide personalized content. You can disable cookies in your browser settings, but some features of the website may not function properly.</p>
+            </div>
+
+            <div class="privacy-section">
+                <h2>5. Security</h2>
+                <p>We implement reasonable technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+            </div>
+
+            <div class="privacy-section">
+                <h2>6. Your Rights</h2>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Access and update your personal information.</li>
+                    <li>Request deletion of your personal information, subject to legal and contractual obligations.</li>
+                    <li>Opt-out of marketing communications by contacting us at <a href="mailto:kumkummaurya006@gmail.com" style="color: var(--accent-color);">kumkummaurya006@gmail.com</a>.</li>
+                </ul>
+            </div>
+
+            <div class="privacy-section">
+                <h2>7. Children's Privacy</h2>
+                <p>Tata1Store does not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us, and we will take steps to remove it.</p>
+            </div>
+
+            <div class="privacy-section">
+                <h2>8. Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time. The updated version will be posted on this page with the effective date. Please review it periodically.</p>
+            </div>
+
+            <div class="contact-info">
+                <h3>9. Contact Us</h3>
+                <p>For any questions regarding this Privacy Policy, please contact us at:</p>
+                <p><strong>Email:</strong> <a href="mailto:kumkummaurya006@gmail.com">kumkummaurya006@gmail.com</a></p>
+                <p><strong>Website:</strong> <a href="https://tata1store.shop" target="_blank">https://tata1store.shop</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tata1Store</h3>
+                    <p>Your trusted destination for quality products at great prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> kumkummaurya006@gmail.com</p>
+                    <p><i class="fas fa-globe"></i> https://tata1store.shop</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tata1Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
